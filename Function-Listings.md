@@ -32,7 +32,7 @@ Assert that the gotten expression is equal to the expected expression.
 ```
 var total = 3+5;
 assert_equal(total, 8); //Assertion OK
-      assert_equal(total, "8"); //Assertion failed
+assert_equal(total, "8"); //Assertion failed
 ```
 
 ### `assert_equalish(got, expected, [msg])`
