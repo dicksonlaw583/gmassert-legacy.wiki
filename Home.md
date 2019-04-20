@@ -6,3 +6,4 @@ Welcome to the wiki for GMAssert Legacy!
 - [Function Listings](Function-Listings)
 - [Using the Breakpoint Hook](Using-the-Breakpoint-Hook)
 - [Configurations](Configurations)
+- [Defining Custom Assertions](Defining-Custom-Assertions)
